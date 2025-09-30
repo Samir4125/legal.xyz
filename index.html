@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>legal.xyz</title>
+    <link rel="shortcut icon" href="Legal.xyz Logo Design.png" type="image/x-icon">
+    <style>
+        body{
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: black;
+            font-size: 16px; /* Base font size */
+        }
+        nav{
+            background-color: chocolate;
+            color: white;
+             /* Using em for padding */
+        }
+        nav ul{
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap; /* Allows items to wrap on smaller screens */
+        }
+        nav ul li a{
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0.5em 2vw; /* Using vw for horizontal margin */
+            font-size: 1em;
+        }
+        nav ul li a:hover{
+            text-decoration: underline;
+            color: greenyellow;
+        }
+        .movie-container{
+            display: flex;
+            overflow-x: auto;
+            padding: 1em;
+            scrollbar-width: thin;
+            flex-wrap: nowrap;
+        }
+        .movie-container::-webkit-scrollbar{
+            height: 0.5em;
+        }
+        .movie-container::-webkit-scrollbar-thumb{
+            background: red;
+            border-radius: 10px;
+        }
+        .movie-container img{
+            width: 25vw; /* Using vw for width to make it responsive */
+            max-width: 150px; /* Optional: Sets a maximum size for larger screens */
+            height: 250px; /* Maintains aspect ratio */
+            margin-right: 1vw;
+            flex-shrink: 0;
+        }
+         .movie-container img:hover{
+            border: 2px solid greenyellow;
+        }
+        .movie-container button {
+            width: 25vw;
+            max-width: 150px;
+            height: auto;
+            min-height: 250px;
+        }
+        header img {
+            width: 8vw;
+            height: auto;
+            max-width: 50px;
+            display: inline-block;
+        }
+        h1 {
+            color: white;
+            display: inline;
+            margin-left: 2vw;
+            font-size: 5vw;
+        }
+        h1, h3 {
+            margin-left: 2vw;
+        }
+        
+        @media (min-width:37.5em) and (max-width:64em){ /* 600px and 1024px converted to em */
+            body{
+                font-size: 1em;
+                background-color: lightgreen;
+            }
+        }
+        @media (max-width:37.4375em){ /* 599px converted to em */
+            body{
+                font-size: 0.875em;
+                background-color: lightcoral;
+            }
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            nav ul li a {
+                margin: 0.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html"><img src="Legal.xyz Logo Design.png" alt="legal.xyz"></a><h1 style="color: white; display: inline; margin-left: 50px;">Welcome to Legal.xyz</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#movies">Movies</a></li>
+                <li><a href="#games">Games</a></li>
+                <li><a href="#aboutm">About</a></li>
+                <li><a href="#con">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="movies" id="movies">
+            <h1 style="color: yellow;">MOVIES</h1>
+            <section class="fu">
+                <h3 style="color: turquoise;">For You</h3>
+                <div class="movie-container">
+                    <a href="https://www.netflix.com/in/title/70131314"><img src="INCEPTION.jfif" alt=""></a>
+                    <a href="https://www.netflix.com/in/title/70305903"><img src="INTERSTELLAR.jfif" alt=""></a>
+                    <a href="https://www.netflix.com/in/title/70095139"><img src="SHUTTERISLAND.jfif" alt=""></a>
+                    <a href="https://www.hotstar.com/in/movies/avengers-endgame/1260013556?search_query=avengers+endgame"><img src="AVENGERS.jfif" alt=""></a>
+                    <a href="https://www.hotstar.com/in/movies/free-guy/1260071301?search_query=free+guy"><img src="freeguy.jfif" alt=""></a>
+                    <a href="https://www.netflix.com/in/title/70132721"><img src="tsnetwork.jfif" alt=""></a>
+                    <a href="https://www.netflix.com/in/title/81309354"><img src="tap.jfif" alt=""></a>
+                    <a href="https://www.primevideo.com/detail/The-Amazing-Spider-Man/0GYYO7JLQ240CSD018QL5BQW9B"><img src="tasp.jfif" alt=""></a>
+                    <a href="https://www.primevideo.com/region/eu/detail/The-Amazing-Spider-Man-2/0KZW29TFCORAR54QHH8FRGN81Q"><img src="tasp2.jfif" alt=""></a>
+                    <a href="https://www.hotstar.com/in/movies/avengers-infinity-war/1660010677?search_query=avengers+infinity+war"><img src="infinitywar.jfif" alt=""></a>
+                    
+            </section>
+        </div>
+        <div class="games" id="games">
+            <h1 style="color: yellow;">Games</h1>
+            <section class="fu">
+                <h3 style="color: aqua;">For You</h3>
+                <div class="movie-container">
+                    <a href="https://www.minecraft.net/en-us/free-trial"><img src="minecraft.jfif" alt=""></a>
+                    <a href="https://store.steampowered.com/app/271590/Grand_Theft_Auto_V_Legacy/"><img src="gtav.jfif" alt=""></a>
+                    <a href="https://store.steampowered.com/app/1659420/UNCHARTED_Legacy_of_Thieves_Collection/"><img src="uncharted.jfif" alt=""></a>
+                    <a href="https://store.steampowered.com/agecheck/app/1888930/"><img src="thelastofus.jfif" alt=""></a>
+                    <a href="https://store.steampowered.com/app/1174180/Red_Dead_Redemption_2/"><img src="rdr2.jfif" alt=""></a>
+                    <a href="https://store.steampowered.com/app/2358720/Black_Myth_Wukong/"><img src="bmwukong.jfif" alt=""></a>
+                    <a href="https://store.steampowered.com/app/12210/Grand_Theft_Auto_IV_The_Complete_Edition/"><img src="gtaiv.jfif" alt=""></a>
+                    <a href="https://store.steampowered.com/app/2668510/Red_Dead_Redemption/"><img src="rdr.jfif" alt=""></a>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer>
+        <section style="background-color: grey;" id="aboutm">
+            <h1 style="color: white;">About Us</h1>
+            <h3 style="color: white;">On our website legal.xyz you can watch movies or play games.Right now we don't have that much content but in future we will make sure you got all movies and games at the minimum prices</h3>
+        </section>
+        <section style="background-color: gray;" id="con">
+            <h1 style="color: white;">Contact Us</h1>
+           <h3 style="color: white;">Mail :-legal.xyz28@gmail.com</h3>
+           <h3><a href="https://www.instagram.com/legal.xyz?igsh=dHVwbHR1NTc3bnZw"><img src="instagram.png" alt=""> Instagram</a></h3>
+        </section>
+    </footer>
+</body>
+</html>
